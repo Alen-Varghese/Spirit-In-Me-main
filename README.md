@@ -1,4 +1,4 @@
-# Spirit-In-Me
+# The Vessel
 Click [here](https://jt5519.github.io/Spirit-In-Me/) to play the game on a GitHub page created for this game. The game textures have been scaled down to a maximum size of 256 to keep the game file under 100mb due to github limitations. So excuse the lower texture quality :)
 
 # Game Details
